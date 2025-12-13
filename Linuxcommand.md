@@ -6,3 +6,5 @@ rm (remove file or folders)
 cp (copy file)
 mv (move/rename)
 cat (view file)
+touch
+nano/vim (file editor)
