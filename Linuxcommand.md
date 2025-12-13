@@ -5,4 +5,4 @@ mkdir (create directory)
 rm (remove file or folders)
 cp (copy file)
 mv (move/rename)
-
+cat (view file)
