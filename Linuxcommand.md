@@ -8,3 +8,6 @@ mv (move/rename)
 cat (view file)
 touch
 nano/vim (file editor)
+who (login user date)
+whoami (login user in pc)
+sudo (administrator permition)
