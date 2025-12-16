@@ -12,3 +12,4 @@ who (login user date)
 whoami (login user in pc)
 sudo (administrator permition)
 git pull
+git push
