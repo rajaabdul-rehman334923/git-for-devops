@@ -13,3 +13,7 @@ whoami (login user in pc)
 sudo (administrator permition)
 git pull
 git push
+git hub
+bash
+git branch
+
